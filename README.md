@@ -1,15 +1,15 @@
 
-##  its_Iguana
+##  itsIguana
 
 ### Indie Game Developer 
 
 Hey! I'm the person behind **Iguana**.
 
-I'm current learning  game development by building original games  with my  pixel artworks, and documenting the entire journey progress.
+I'm currently learning  game development by building original games  with my  pixel artworks, and documenting the entire journey progress.
 
 ---
 
-##  Current  Ongoing Project
+##  Current Project
 
 ### Iguana: Lost in the Dark
 
