@@ -81,30 +81,16 @@ This is my current game project, built with Godot.
 ---
 
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F0EEDD,100:DCE5D3&height=75&text=MY%20GITHUB%20ACTIVITY&fontSize=25&fontColor=28382D" width="100%" />
+  <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity" />
 </p>
 
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#F0EEDD">
-  <h3>My GitHub Profile</h3>
-  <p>Follow along as I build, learn and experiment.</p>
-  <a href="https://github.com/iguanaismd">
-    <img src="https://img.shields.io/badge/Explore%20my%20repositories-304638?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</td>
-</tr>
-<tr>
-<td align="center" bgcolor="#DCE5D3">
-  <h3>My Contribution Activity</h3>
-  <p>My GitHub contribution calendar lives on my profile.</p>
-  <a href="https://github.com/iguanaismd">
-    View my GitHub activity
-  </a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/iguanaismd">Explore my repositories</a>
+  ·
+  <a href="https://github.com/iguanaismd">View my profile</a>
+</p>
 
 
 
