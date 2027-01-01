@@ -4,9 +4,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1200&color=596454&center=true&vCenter=true&width=500&lines=Making+pixel+worlds;designing+game;Debugging+instead+of+sleeping;Lip+gloss+on" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1200&color=596454&center=true&vCenter=true&width=500&lines=Making+pixel+worlds;Designing+little+games;Debugging+instead+of+sleeping;Lip+gloss+on" alt="Typing SVG" />
 </p>
-
 
 <p align="center">
   <a href="https://itsiguana.blogspot.com/">BLOG</a> ·
@@ -80,22 +79,18 @@ This is my current game project, built with Godot.
 
 ---
 
-
-
 <p align="center">
-  <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity" />
+  <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity and development journey" />
 </p>
-
 
 <p align="center">
   <a href="https://github.com/iguanaismd?tab=repositories">
-    <img src="./assets/repositories.svg" width="48%" alt="My repositories" />
+    <img src="https://img.shields.io/badge/Browse%20My%20Repositories-304638?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories" />
   </a>
   <a href="https://itsiguana.blogspot.com/">
-    <img src="./assets/dev-journey.svg" width="48%" alt="My development diary" />
+    <img src="https://img.shields.io/badge/Read%20My%20Devlog-8BA58A?style=for-the-badge&logo=blogger&logoColor=192820" alt="Read development diary" />
   </a>
 </p>
-
 
 ---
 
