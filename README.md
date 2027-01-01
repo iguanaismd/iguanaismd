@@ -91,6 +91,19 @@ This is my current game project, built with Godot.
     <img src="https://img.shields.io/badge/Read%20My%20Devlog-8BA58A?style=for-the-badge&logo=blogger&logoColor=192820" alt="Read development diary" />
   </a>
 </p>
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:DCE5D3,100:F0EEDD&height=65&text=MY%20CONTRIBUTION%20GARDEN&fontSize=25&fontColor=28382D" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iguanaismd/iguanaismd/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iguanaismd/iguanaismd/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/iguanaismd/iguanaismd/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
