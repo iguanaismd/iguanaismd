@@ -29,6 +29,34 @@ But that's part of making games, right?
 
 ---
 
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:192820,100:304638&height=65&text=BEHIND%20THE%20PIXELS&fontSize=25&fontColor=F0EEDD" width="100%" />
+</p>
+
+<p align="center">
+  <b>Currently in my developer era...</b>
+</p>
+
+<p align="center">
+  Making games, drawing pixels, fixing bugs<br/>
+  and occasionally questioning my life choices.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-304638?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MOOD-CREATING-8BA58A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/COFFEE-NEEDED-F0EEDD?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <i>"A little progress is still progress."</i>
+</p>
+
+---
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:192820,100:304638&height=65&text=CURRENT%20PROJECT&fontSize=25&fontColor=F0EEDD" width="100%" />
 </p>
@@ -91,7 +119,7 @@ This is my current game project, built with Godot.
     <img src="https://img.shields.io/badge/Read%20My%20Devlog-8BA58A?style=for-the-badge&logo=blogger&logoColor=192820" alt="Read development diary" />
   </a>
 </p>
----
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:DCE5D3,100:F0EEDD&height=65&text=MY%20CONTRIBUTION%20GARDEN&fontSize=25&fontColor=28382D" width="100%" />
