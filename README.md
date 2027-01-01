@@ -87,11 +87,10 @@ This is my current game project, built with Godot.
 </p>
 
 <p align="center">
-  <a href="https://github.com/iguanaismd">Explore my repositories</a>
+  <a href="https://github.com/iguanaismd?tab=repositories">Browse my repositories</a>
   ·
-  <a href="https://github.com/iguanaismd">View my profile</a>
+  <a href="https://itsiguana.blogspot.com/">Read my development diary</a>
 </p>
-
 
 
 ---
