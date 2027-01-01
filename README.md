@@ -86,10 +86,14 @@ This is my current game project, built with Godot.
   <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity" />
 </p>
 
+
 <p align="center">
-  <a href="https://github.com/iguanaismd?tab=repositories">Browse my repositories</a>
-  ·
-  <a href="https://itsiguana.blogspot.com/">Read my development diary</a>
+  <a href="https://github.com/iguanaismd?tab=repositories">
+    <img src="./assets/repositories.svg" width="48%" alt="My repositories" />
+  </a>
+  <a href="https://itsiguana.blogspot.com/">
+    <img src="./assets/dev-journey.svg" width="48%" alt="My development diary" />
+  </a>
 </p>
 
 
